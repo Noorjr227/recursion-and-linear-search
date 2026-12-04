@@ -1,0 +1,29 @@
+#include <iostream>
+using namespace std;
+
+int sumDigits(int number)
+{
+    if (number == 0)
+    {
+        return 0;
+    }
+
+    else
+    {
+        return (number % 10) + sumDigits(number / 10);
+    }
+}
+
+int main()
+{
+    int number;
+
+    cout << "Enter a positive integer: ";
+    cin >> number;
+
+    int result = sumDigits(number);
+
+    cout << "Sum of digits = " << result;
+
+    return 0;
+}
